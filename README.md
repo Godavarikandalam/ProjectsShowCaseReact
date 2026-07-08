@@ -1,22 +1,4 @@
-The goal of this coding exam is to quickly get you off the ground with **setState Callback Function**.
 
-### Refer to the video and image below:
-
-<div style="text-align: center;">
-    <video style="max-width:70%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12);outline:none;" loop="true" autoplay="autoplay" controls="controls" muted>
-    <source src="https://assets.ccbp.in/frontend/content/react-js/projects-showcase-success-output.mp4" type="video/mp4">
-  </video>
-</div>
-
-<br/>
-
-**Failure View**
-
-<div style="text-align: center;">
-    <img src="https://assets.ccbp.in/frontend/content/react-js/projects-showcase-failure-output.gif" alt="failure view" style="max-width:70%;box-shadow:0 2.8px 2.2px rgba(0, 0, 0, 0.12)">
-</div>
-
-<br/>
 
 ### Design Files
 
@@ -41,35 +23,6 @@ The goal of this coding exam is to quickly get you off the ground with **setStat
 </details>
 
 ### Completion Instructions
-
-<details>
-
-<summary>Functionality to be added</summary>
-
-<br/>
-
-The app must have the following functionalities
-
-- When the app is opened initially,
-
-  - An HTTP GET request should be made to **projectsApiUrl** with query parameter as `category` and its initial value as `ALL`
-  - The **_loader_** should be displayed while fetching the data
-  - After the data is fetched successfully, display the projects list received in the API response
-
-- When a category option is selected,
-
-  - An HTTP GET request should be made to the **projectsApiUrl** with the query parameter as `category` and its value as the `id` of the active category option
-  - The **_loader_** should be displayed while fetching the data
-  - After the data is fetched successfully, display the projects list received in the API response
-
-- The `App` component is provided with `categoriesList`. It consists of a list of category objects with the following properties in each category object
-
-  |     Key     | Data Type |
-  | :---------: | :-------: |
-  |     id      |  String   |
-  | displayText |  String   |
-
-</details>
 
 <details>
 
@@ -107,21 +60,6 @@ Returns a response containing the list of all projects
 
 </details>
 
-### Important Note
-
-<details>
-
-<summary>Click to view</summary>
-
-<br/>
-
-**The following instructions are required for the tests to pass**
-
-- Each category option in the HTML `select` element should have the value attribute as the value of key `id` and text content as the value of the key `displayText` from the `categoriesList` provided
-- Wrap the `Loader` component with an HTML container element and add the `data-testid` attribute value as **loader** to it
-- The project image in each project item should have the alt as the value of the key `name` from each project object in the projects API response
-
-</details>
 
 ### Resources
 
@@ -158,7 +96,5 @@ Returns a response containing the list of all projects
 
 </details>
 
-> ### _Things to Keep in Mind_
->
-> - All components you implement should go in the `src/components` directory.
-> - Don't change the component folder names as those are the files being imported into the tests.
+### Deployed Link
+    https://projsshowcase.ccbp.tech/
