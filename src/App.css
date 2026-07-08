@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app-container {
+  height: 100vh;
+}
+
+.nav-container {
+  height: 13vh;
+  background-color: #f1f5f9;
+  padding-left: 30px;
+}
+
+.website-logo {
+  width: 100px;
+  height: 50px;
+}
+
+.main-container {
+  height: 80vh;
+  padding: 30px;
+}
+
+.select-container {
+  width: 100px;
+  height: 40px;
+}
+
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.failure-heading {
+  font-family: 'Roboto';
+  font-size: 30px;
+  color: #475569;
+}
+
+.failure-description {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #475569;
+}
+
+.failure-btn {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: white;
+  outline: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #328af2;
+}
+
+.success-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  list-style-type: none;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
