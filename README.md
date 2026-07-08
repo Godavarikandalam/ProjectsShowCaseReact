@@ -1,4 +1,4 @@
-
+In this project, I built **Project Show Case** app.
 
 ### Design Files
 
